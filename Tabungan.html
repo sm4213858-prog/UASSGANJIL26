@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aplikasi Tabungan Siswa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <nav class="navigasi">
+    <a href="index.html">beranda</a>|
+    <a href="kontak.html">kontak</a>|
+    <a href="produk.html">produk</a>|
+    <a href="Tabungan.html">Tabungan</a>|
+  </nav>
+  
+  <h1>🏫tabungan siswa</h1>
+  <p>koprasi siswa insan cemerlang</p>
+  <!--area game -->
+  <div class="kartu-profil">
+    <img id="foto-koin" src="koin1.jpg" alt="" width="150px" />
+    <h2 id="status-koin">mulai kaya🔥</h2>
+    <p>Rp: <b id="teks-porsi">0</b></p>
+    
+    <p>
+      <input type="number" id="input-koin" value="1">
+      <button onclick="+ tabung ()">+ tabung</button>
+    </p>
+    <button onclick="tarik()">- tarik uang (-1)</button>
+    
+    <p>
+      <button onclick="reset()">🔄 Reset permainan</button>
+    </p>
+  </div>
+  
+  <!-- menghubungkan ke file javascript terpisah -->
+  <script src="minigame.js"></script>
+  
+</body>
+
+</html>
